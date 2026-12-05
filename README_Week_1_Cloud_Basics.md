@@ -1,8 +1,8 @@
 # Week 1 – Cloud Basics
 
 ## Assignment files
-- `Week_1_Cloud_Basics_Assignment.docx` – editable Word report, prepared by **Sahil Thakur**.
-- `Week_1_Cloud_Basics_Assignment.pdf` – PDF version for preview or submission.
+- `Week_1_Cloud_Basics_Assignment.docx` 
+- `Week_1_Cloud_Basics_Assignment.pdf`
 
 ## What is included
 1. Definition of cloud computing.
